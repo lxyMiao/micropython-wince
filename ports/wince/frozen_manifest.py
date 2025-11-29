@@ -1,0 +1,5 @@
+freeze("$(PORT_DIR)/frozen/")
+module("frozen/webrepl.py")
+require("requests")
+require("threading")
+include("$(MPY_DIR)/extmod/asyncio")
